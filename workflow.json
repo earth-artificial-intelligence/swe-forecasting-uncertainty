@@ -1,0 +1,9 @@
+{
+  "id" : "kxdq5a3471acwj5nhet7",
+  "name" : "snowcast_wormhole",
+  "description" : "The complete workflow for snowcast workflow creation, train, test, validation, deploy, predict.",
+  "owner" : "111111",
+  "confidential" : "FALSE",
+  "edges" : "[]",
+  "nodes" : "[{\"title\":\"probabilistic_swe_forecasting\",\"id\":\"tvo1xz-9bcX0\",\"x\":-60.373695373535156,\"y\":186.459228515625,\"color\":\"white\",\"status\":\"none\"},{\"title\":\"probabilistic_swe_forecasting\",\"id\":\"tvo1xz-HHLLU\",\"x\":-62.52034378051758,\"y\":74.27310562133789,\"color\":\"white\",\"status\":\"none\"}]"
+}
